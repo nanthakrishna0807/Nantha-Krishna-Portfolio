@@ -107,7 +107,11 @@ export function WelcomePage() {
           </div>
 
           <h1 id="welcome-heading" className="hero-name welcome-animate-2">
-            {profile.name}
+            {profile.name}{' '}
+            <span style={{ color: 'var(--accent)', fontWeight: 500 }}>|</span>{' '}
+            <span style={{ color: 'var(--highlight)', fontSize: '0.66em', fontWeight: 600 }}>
+              IT Portfolio
+            </span>
           </h1>
 
           <div className="welcome-animate-3">
