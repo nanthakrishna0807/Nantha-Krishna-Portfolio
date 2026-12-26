@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>V. Nantha Krishna — Aspiring Full-Stack Developer & AI Enthusiast</title>
+    <meta
+      name="description"
+      content="Portfolio of V. Nantha Krishna, an Information Technology undergraduate in Chennai building web applications, exploring machine learning, and pursuing data analytics."
+    />
+    <meta name="author" content="V. Nantha Krishna" />
+    <meta name="theme-color" content="#080A0F" />
+
+    <!-- Open Graph / Social Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="V. Nantha Krishna — Portfolio" />
+    <meta
+      property="og:description"
+      content="Aspiring Full-Stack Developer | AI Enthusiast | Aspiring Data Analyst. Explore projects, skills, education, and resume."
+    />
+    <meta property="og:image" content="/images/og-portrait.jpg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="V. Nantha Krishna — Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Aspiring Full-Stack Developer | AI Enthusiast | Aspiring Data Analyst."
+    />
+    <meta name="twitter:image" content="/images/og-portrait.jpg" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('nk-theme');
+          var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
